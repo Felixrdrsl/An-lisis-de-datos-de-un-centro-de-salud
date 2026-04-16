@@ -39,13 +39,35 @@ public class Main {
 
         IO.println("=== 8. Crear un mapa donde la clave sea la especialidad y el valor sea el número de consultas " +
                 "realizadas de esa especialidad. ===");
-        consPaciente.getMapaEspecialidades().forEach(IO::println);
+        //consPaciente.getMapaEspecialidades().forEach(((k,v) -> IO.println(k + ": " + v)));
+
+        IO.println("=== 9. Crear un mapa donde la clave sea el municipio y el valor sea el número de pacientes atendidos" +
+                "en ese municipio. ===");
+        //consPaciente.getMapaPacientesPorMunicipio().forEach(((k,v) -> IO.println(k + ": " + v)));
+
+        IO.println("=== 10. Obtener el tiempo de espera medio de cada especialidad. ===");
+        //consPaciente.getMediaDeCadaEspecialidad().forEach(((k,v) -> IO.println(k + ": " + v)));
 
 
+        IO.println("=== 11. Crear un mapa con el número de pacientes derivados agrupados por especialidad. ===");
+        //consPaciente.getNumeroPacientesPorEspecialidad().forEach(((k,v) -> IO.println(k + ": " + v)));
 
+        IO.println("=== 12. Crear un mapa donde la clave sea el mes de consulta (valor numérico del 1 al 12) y el valor sea" +
+                " el número de consultas de ese mes. ===");
 
+        //consPaciente.getClaveMesYNumeroConsultas().forEach(((k,v) -> IO.println(k + ": " + v)));
 
+        IO.println("=== 13. Obtener la especialidad que más pacientes ha derivado. ===");
+        //consPaciente.getEspecialidadMasPacientesDerivados().forEach(((k,v) -> IO.println(k + ": " + v)));
 
+        IO.println("=== 14. Verificar si todos los pacientes atendidos en Pediatría tienen menos de 15 años. ===");
+        if (consPaciente.getPacientesAtendidosPediatria())
+            IO.println("LO cumple");
+        else
+            IO.println("No lo cumple");
+
+        IO.println("=== 15. Calcular qué porcentaje del total de pacientes han sido derivados a otro especialista. ===");
+        consPaciente.getPorcentajeTotalPacientesDerivados().longValue();
 
 
 
